@@ -1,0 +1,5 @@
+{
+  "name": "AI Trading Advisor",
+  "description": "An AI-driven trading assistant that provides buy, sell, and hold signals for Indian markets. It includes a portfolio simulator, risk controls, and AI-generated explanations for each recommendation.",
+  "requestFramePermissions": []
+}
